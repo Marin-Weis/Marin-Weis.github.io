@@ -19,6 +19,7 @@ import imgMongo from "../assets/techno/mongodb.svg";
 import lycee from "../assets/education/lycee2.webp";
 import iut from "../assets/education/iut.png";
 import saintMalo from "../assets/education/saintMalo.png";
+import tudublin from "../assets/education/tudublin.svg";
 
 const skills = [
   { name: "Java", img: imgJava },
@@ -37,7 +38,7 @@ const skills = [
   { name: "CSS", img: imgCSS },
 ];
 
-const educationImages = [iut, lycee, saintMalo];
+const educationImages = [tudublin, iut, lycee, saintMalo];
 
 const Experiences = () => {
   const { t } = useLanguage();
@@ -101,7 +102,7 @@ const Experiences = () => {
                 {item.description}
               </p>
               <span className="badge badge-ghost badge-xs absolute right-4 top-4">
-                {index === 0
+                {index <= 1
                   ? t.education.badges.current
                   : t.education.badges.completed}
               </span>

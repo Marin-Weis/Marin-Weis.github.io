@@ -76,28 +76,36 @@ const en = {
       badges: { current: "Current", completed: "Completed" },
       items: [
         {
-          title: "Diploma in Computer Science",
-          institution: "IUT of Vannes",
-          result: "current student",
-          duration: "2024 - 2027",
+          title: "Erasmus+ Semester Exchange — Computer Science",
+          institution: "TU Dublin — Tallaght Campus, Ireland",
+          result: "Semester 5 (taught in English)",
+          duration: "Sept. 2026 - Jan. 2027",
           description:
-            "Pursuing a BUT in Computer Science, focusing on software development, web technologies and database management.",
+            "Courses in DevOps (CI/CD), Virtualisation, AI Theory to Practice and Trustworthy AI, alongside international teamwork.",
         },
         {
-          title: "Bachelor's Degree in Science",
-          institution: "Jacques Cartier High School, Saint-Malo",
-          result: "Baccalauréat S, high honors",
+          title: "BUT in Computer Science (AI Track)",
+          institution: "IUT of Vannes (Université Bretagne Sud)",
+          result: "3rd-year student",
+          duration: "2024 - 2027",
+          description:
+            "Application development track (design, engineering, validation) with an AI specialization: backend APIs, DevOps, databases and machine learning.",
+        },
+        {
+          title: "French Baccalaureate (Science)",
+          institution: "Lycée Jacques Cartier, Saint-Malo",
+          result: "Baccalauréat Général, honors (Mention Bien)",
           duration: "2021 - 2024",
           description:
-            "Completed a rigorous curriculum focused on mathematics, physics and computer science, achieving high honors.",
+            "Specialties in Mathematics and Physics-Chemistry, plus Advanced Mathematics (Maths Expertes).",
         },
         {
           title: "Diploma of Musical Studies",
           institution: "Claude Debussy Conservatory, Saint-Malo",
-          result: "oboe specialty",
+          result: "oboe specialty (BEM)",
           duration: "2010 - 2024",
           description:
-            "Developed musical skills and discipline through years of dedicated study and practice of the oboe.",
+            "Developed musical skills and discipline through 10+ years of dedicated study and practice of the oboe.",
         },
       ],
     },
@@ -183,7 +191,7 @@ const en = {
         {
           role: "Lifeguard",
           company: "Aquamalo",
-          period: "July & August 2025",
+          period: "July & August 2025 & 2026",
           tasks: [
             "Supervised and secured swimming areas, preventing water-related risks.",
             "Responded quickly to incidents, providing assistance and first aid.",
@@ -960,28 +968,36 @@ const fr: Dict = {
       badges: { current: "En cours", completed: "Terminé" },
       items: [
         {
-          title: "Diplôme en informatique",
-          institution: "IUT de Vannes",
-          result: "étudiant actuel",
+          title: "Échange universitaire Erasmus+ — Informatique",
+          institution: "TU Dublin — Campus de Tallaght, Irlande",
+          result: "Semestre 5 (cours en anglais)",
+          duration: "Sept. 2026 - Janv. 2027",
+          description:
+            "Cours de DevOps (CI/CD), Virtualisation, AI Theory to Practice et Trustworthy AI, avec projets collaboratifs internationaux.",
+        },
+        {
+          title: "BUT Informatique (Spécialité IA)",
+          institution: "IUT de Vannes (Université Bretagne Sud)",
+          result: "étudiant en 3e année",
           duration: "2024 - 2027",
           description:
-            "BUT Informatique, axé sur le développement logiciel, les technologies web et la gestion de bases de données.",
+            "Parcours Réalisation d'applications (conception, développement, validation) avec spécialité IA : API backend, DevOps, bases de données et machine learning.",
         },
         {
-          title: "Baccalauréat scientifique",
+          title: "Baccalauréat Général",
           institution: "Lycée Jacques Cartier, Saint-Malo",
-          result: "Baccalauréat S, mention très bien",
+          result: "Mention Bien",
           duration: "2021 - 2024",
           description:
-            "Cursus rigoureux axé sur les mathématiques, la physique et l'informatique, obtenu avec mention très bien.",
+            "Spécialités Mathématiques et Physique-Chimie, avec option Mathématiques Expertes.",
         },
         {
-          title: "Diplôme d'études musicales",
+          title: "Brevet d'études musicales (BEM)",
           institution: "Conservatoire Claude Debussy, Saint-Malo",
           result: "spécialité hautbois",
           duration: "2010 - 2024",
           description:
-            "Développement de compétences musicales et de la discipline à travers des années d'étude et de pratique du hautbois.",
+            "Développement de compétences musicales et de rigueur à travers plus de 10 ans d'étude et de pratique du hautbois.",
         },
       ],
     },
@@ -1067,7 +1083,7 @@ const fr: Dict = {
         {
           role: "Maître-nageur sauveteur",
           company: "Aquamalo",
-          period: "Juillet & Août 2025",
+          period: "Juillet & Août 2025 & 2026",
           tasks: [
             "Surveillance et sécurisation des bassins, prévention des risques aquatiques.",
             "Réaction rapide aux incidents, assistance et premiers secours.",
@@ -1842,28 +1858,36 @@ const de: Dict = {
       badges: { current: "Laufend", completed: "Abgeschlossen" },
       items: [
         {
-          title: "Diplom in Informatik",
-          institution: "IUT Vannes",
-          result: "aktueller Student",
+          title: "Erasmus+ Auslandssemester — Informatik",
+          institution: "TU Dublin — Campus Tallaght, Irland",
+          result: "5. Semester (auf Englisch)",
+          duration: "Sept. 2026 - Jan. 2027",
+          description:
+            "Kurse in DevOps (CI/CD), Virtualisierung, AI Theory to Practice und Trustworthy AI sowie internationale Teamprojekte.",
+        },
+        {
+          title: "BUT Informatik (Schwerpunkt KI)",
+          institution: "IUT Vannes (Université Bretagne Sud)",
+          result: "Student im 3. Studienjahr",
           duration: "2024 - 2027",
           description:
-            "BUT in Informatik mit Schwerpunkt auf Softwareentwicklung, Webtechnologien und Datenbankverwaltung.",
+            "Studienrichtung Anwendungsentwicklung (Konzeption, Entwicklung, Validierung) mit KI-Spezialisierung: Backend-APIs, DevOps, Datenbanken und Machine Learning.",
         },
         {
-          title: "Wissenschaftliches Abitur",
+          title: "Französisches Abitur (Baccalauréat Général)",
           institution: "Lycée Jacques Cartier, Saint-Malo",
-          result: "Baccalauréat S, mit Auszeichnung",
+          result: "Auszeichnung (Mention Bien)",
           duration: "2021 - 2024",
           description:
-            "Anspruchsvoller Lehrplan mit Schwerpunkt auf Mathematik, Physik und Informatik, abgeschlossen mit Auszeichnung.",
+            "Leistungskurse Mathematik und Physik-Chemie sowie Zusatzkurs vertiefte Mathematik (Maths Expertes).",
         },
         {
-          title: "Diplom für Musikstudien",
+          title: "Diplom für Musikstudien (BEM)",
           institution: "Conservatoire Claude Debussy, Saint-Malo",
           result: "Fachrichtung Oboe",
           duration: "2010 - 2024",
           description:
-            "Entwicklung musikalischer Fähigkeiten und Disziplin durch jahrelanges Studium und Üben der Oboe.",
+            "Entwicklung musikalischer Fähigkeiten und Ausdauer durch über 10 Jahre intensives Oboen-Studium.",
         },
       ],
     },
@@ -1949,7 +1973,7 @@ const de: Dict = {
         {
           role: "Rettungsschwimmer",
           company: "Aquamalo",
-          period: "Juli & August 2025",
+          period: "Juli & August 2025 & 2026",
           tasks: [
             "Überwachung und Sicherung der Schwimmbereiche, Vermeidung von Wassergefahren.",
             "Schnelle Reaktion auf Vorfälle, Hilfeleistung und Erste Hilfe.",

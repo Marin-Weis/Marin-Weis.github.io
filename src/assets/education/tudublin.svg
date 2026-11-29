@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <rect width="80" height="80" rx="14" fill="#004C6D"/>
+  <rect x="4" y="4" width="72" height="72" rx="11" fill="none" stroke="#00A9E0" stroke-width="2" opacity="0.7"/>
+  <text x="40" y="36" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="24" fill="#FFFFFF">TU</text>
+  <text x="40" y="56" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="13" letter-spacing="1" fill="#38BDF8">DUBLIN</text>
+</svg>

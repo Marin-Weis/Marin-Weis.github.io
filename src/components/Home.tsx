@@ -9,11 +9,10 @@ import ubs from "../assets/education/ubs.jpg";
 import iut from "../assets/education/iut.png";
 import { useLanguage } from "../i18n/language";
 
-const CV_URL = `${import.meta.env.BASE_URL}CV_Weis_Marin.pdf`;
-
 const Home = () => {
   const navigate = useNavigate();
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const cvUrl = `${import.meta.env.BASE_URL}CV_Weis_Marin_${lang.toUpperCase()}.pdf`;
   const year = new Date().getFullYear();
   const [cvOpen, setCvOpen] = useState(false);
 
@@ -185,7 +184,7 @@ const Home = () => {
           >
             <div className="absolute top-3 right-3 z-10 flex items-center gap-2">
               <a
-                href={CV_URL}
+                href={cvUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-sm gap-2 bg-base-100/40 hover:bg-base-100/80 backdrop-blur-md border border-base-100/30 text-base-content shadow-lg"
@@ -203,7 +202,7 @@ const Home = () => {
               </button>
             </div>
             <iframe
-              src={`${CV_URL}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
+              src={`${cvUrl}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
               title="CV Marin Weis"
               className="w-full h-full rounded-2xl shadow-2xl bg-white"
             />
