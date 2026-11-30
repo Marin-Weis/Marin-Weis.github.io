@@ -16,8 +16,9 @@ import {
 import Title from "./Title";
 import { useLanguage } from "../i18n/language";
 
-import welcome from "../assets/projects/Ask Combak/askcombak-welcome.webp";
-import chat from "../assets/projects/Ask Combak/askcombak-chat.webp";
+import stageChat from "../assets/projects/Ask Combak/stage-chat.png";
+import stageLists from "../assets/projects/Ask Combak/stage-lists.png";
+import stageSuggestions from "../assets/projects/Ask Combak/stage-suggestions.png";
 import dash from "../assets/projects/Ask Combak/dash-ask-combak.png";
 
 const techs = [
@@ -101,16 +102,27 @@ const StageCombakCaseStudy = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 gap-3">
-          {[welcome, chat].map((src, i) => (
+        <div className="space-y-3">
+          <img
+            src={stageChat}
+            alt="Ask Combak — Assistant conversationnel"
+            loading="lazy"
+            className="w-full rounded-2xl border border-base-300/60 shadow-lg"
+          />
+          <div className="grid grid-cols-2 gap-3">
             <img
-              key={i}
-              src={src}
-              alt="Ask Combak"
+              src={stageLists}
+              alt="Ask Combak — Mes listes et favoris"
               loading="lazy"
               className="w-full rounded-2xl border border-base-300/60 shadow-lg"
             />
-          ))}
+            <img
+              src={stageSuggestions}
+              alt="Ask Combak — Suggestions personnalisées"
+              loading="lazy"
+              className="w-full rounded-2xl border border-base-300/60 shadow-lg"
+            />
+          </div>
         </div>
       </section>
 
