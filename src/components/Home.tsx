@@ -71,7 +71,7 @@ const Home = () => {
           <button
             type="button"
             onClick={handleViewProjects}
-            className="btn btn-outline md:btn-md btn-sm gap-2 hover:border-primary hover:bg-primary hover:text-primary-content"
+            className="btn btn-outline border-base-300 text-base-content md:btn-md btn-sm gap-2 hover:border-base-content/30 hover:bg-base-200/70 hover:text-base-content transition-colors duration-200"
           >
             <span>{t.home.projectsBtn}</span>
             <FolderOpen className="w-4 h-4 md:w-5 md:h-5" />
@@ -80,7 +80,7 @@ const Home = () => {
           <button
             type="button"
             onClick={() => setCvOpen(true)}
-            className="btn btn-ghost md:btn-md btn-sm gap-2 hover:bg-base-200/80"
+            className="btn btn-ghost md:btn-md btn-sm gap-2 hover:bg-base-200/60 transition-colors duration-200"
           >
             <Eye className="w-4 h-4 md:w-5 md:h-5" />
             <span>{t.home.cvBtn}</span>
@@ -92,7 +92,7 @@ const Home = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="btn btn-ghost btn-circle btn-xs md:btn-sm hover:scale-105 transition-transform"
+              className="btn btn-ghost btn-circle btn-xs md:btn-sm hover:bg-base-200/60 transition-colors duration-200"
             >
               <img src={github} alt="GitHub" className="w-4 h-4 md:w-5 md:h-5" />
             </a>
@@ -101,7 +101,7 @@ const Home = () => {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="btn btn-ghost btn-circle btn-xs md:btn-sm hover:scale-105 transition-transform"
+              className="btn btn-ghost btn-circle btn-xs md:btn-sm hover:bg-base-200/60 transition-colors duration-200"
             >
               <img
                 src={linkedin}
@@ -112,8 +112,8 @@ const Home = () => {
           </div>
         </div>
 
-        <div className="inline-flex items-center gap-3 rounded-2xl bg-base-100/80 border border-base-300/70 px-4 py-3 text-xs md:text-sm">
-          <span className="badge badge-accent badge-sm">
+        <div className="flex items-center gap-3 rounded-2xl bg-base-100/80 border border-base-300/70 px-4 py-3 text-xs md:text-sm w-full max-w-xl">
+          <span className="badge badge-accent badge-sm shrink-0">
             {t.home.currentlyBadge}
           </span>
           <span className="text-base-content/80">
@@ -122,17 +122,17 @@ const Home = () => {
           </span>
         </div>
 
-        <div className="glass-card-soft relative overflow-hidden px-4 py-3 text-xs md:text-sm space-y-2 max-w-xl">
+        <div className="glass-card-soft relative overflow-hidden px-4 py-3.5 text-xs md:text-sm space-y-2.5 w-full max-w-xl">
           <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-accent to-primary/70" />
           <span className="badge badge-accent badge-sm">
             {t.home.combakSpotlight.label}
           </span>
           <p className="text-base-content/80">{t.home.combakSpotlight.text}</p>
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => navigate("/stage-combak")}
-              className="btn btn-accent btn-xs md:btn-sm gap-1"
+              className="btn btn-accent btn-xs md:btn-sm gap-1.5 hover:brightness-105 transition-all duration-200"
             >
               <Briefcase className="w-3 h-3 md:w-4 md:h-4" />
               {t.home.combakSpotlight.stageButton}
@@ -141,7 +141,7 @@ const Home = () => {
               href={`${import.meta.env.BASE_URL}stage-combak/lettre-recommandation-combak-marin-weis.pdf`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-outline btn-xs md:btn-sm gap-1"
+              className="btn btn-outline border-base-300/80 text-base-content/85 btn-xs md:btn-sm gap-1.5 hover:border-base-content/30 hover:bg-base-200/70 hover:text-base-content transition-colors duration-200"
             >
               <FileText className="w-3 h-3 md:w-4 md:h-4" />
               {t.home.combakSpotlight.letterButton}
@@ -150,7 +150,7 @@ const Home = () => {
               href={`${import.meta.env.BASE_URL}stage-combak/rapport-stage-combak-marin-weis.pdf`}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn btn-outline btn-xs md:btn-sm gap-1"
+              className="btn btn-outline border-base-300/80 text-base-content/85 btn-xs md:btn-sm gap-1.5 hover:border-base-content/30 hover:bg-base-200/70 hover:text-base-content transition-colors duration-200"
             >
               <FileText className="w-3 h-3 md:w-4 md:h-4" />
               {t.home.combakSpotlight.reportButton}

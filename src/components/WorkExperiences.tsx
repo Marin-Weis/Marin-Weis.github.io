@@ -67,8 +67,11 @@ const WorkExperiences = () => {
             <p className="text-xs md:text-sm text-base-content/80">
               {t.work.featured.text}
             </p>
-            <div className="flex flex-wrap gap-2 pt-1">
-              <Link to="/stage-combak" className="btn btn-accent btn-sm gap-1">
+            <div className="flex flex-wrap items-center gap-2 pt-1">
+              <Link
+                to="/stage-combak"
+                className="btn btn-accent btn-sm gap-1.5 hover:brightness-105 transition-all duration-200"
+              >
                 <Briefcase className="w-4 h-4" />
                 {t.work.featured.stageButton}
               </Link>
@@ -76,7 +79,7 @@ const WorkExperiences = () => {
                 href={`${import.meta.env.BASE_URL}stage-combak/lettre-recommandation-combak-marin-weis.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-outline btn-sm gap-1"
+                className="btn btn-outline border-base-300/80 text-base-content/85 btn-sm gap-1.5 hover:border-base-content/30 hover:bg-base-200/70 hover:text-base-content transition-colors duration-200"
               >
                 <FileText className="w-4 h-4" />
                 {t.work.featured.letterButton}
