@@ -49,6 +49,15 @@ const routes = [
       "Projet personnel de Marin Weis : un service Python conteneurisé (Flask, Docker) déployé de façon idempotente avec Ansible, supervisé par Prometheus (règles d'alerte) et Grafana (datasource et dashboard provisionnés as code), avec un pipeline GitHub Actions.",
   },
   {
+    slug: "stage-combak",
+    title: "Stage Full-Stack IA chez Combak — Recommandation & Rapport | Marin Weis",
+    description:
+      "Stage de Marin Weis chez Combak (avril – juin 2026) : développement full-stack de l'assistant IA Ask Combak, lettre de recommandation et rapport de stage.",
+    heading: "Stage Full-Stack IA chez Combak — Marin Weis",
+    summary:
+      "Stage BUT 2 de neuf semaines (13 avril – 17 juin 2026) chez Combak, comparateur de produits reconditionnés : développement full-stack de Sam / Ask Combak (Next.js, TypeScript, Vercel AI SDK, Typesense, MongoDB), mise en production le 21 mai 2026, lettre de recommandation de Tom Rouchy (CEO) et rapport de stage.",
+  },
+  {
     slug: "ask-combak",
     title: "Ask Combak — Assistant Shopping IA Conversationnel (Stage Full-Stack) | Marin Weis",
     description:

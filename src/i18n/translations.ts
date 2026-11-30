@@ -32,6 +32,7 @@ const en = {
       },
     },
     home: {
+    combakSpotlight: {"label":"Combak internship","text":"Explore my full-stack AI internship and my supervisor's recommendation.","stageButton":"View internship","reportButton":"Report","letterButton":"Letter","reportPreviewTitle":"Internship report","letterPreviewTitle":"Recommendation letter","openReport":"Open in new tab","openLetter":"Open in new tab"},
       eyebrow: "Portfolio {year} · Web & Mobile",
       greeting: "Hello,",
       iam: "I'm",
@@ -76,7 +77,7 @@ const en = {
       badges: { current: "Current", completed: "Completed" },
       items: [
         {
-          title: "Erasmus+ Semester Exchange — Computer Science",
+          title: "Erasmus Semester Exchange — Computer Science",
           institution: "TU Dublin — Tallaght Campus, Ireland",
           result: "Semester 5 (taught in English)",
           duration: "Sept. 2026 - Jan. 2027",
@@ -84,7 +85,7 @@ const en = {
             "Courses in DevOps (CI/CD), Virtualisation, AI Theory to Practice and Trustworthy AI, alongside international teamwork.",
         },
         {
-          title: "BUT in Computer Science (AI Track)",
+          title: "BUT in Computer Science (Development Track - AI Specialty)",
           institution: "IUT of Vannes (Université Bretagne Sud)",
           result: "3rd-year student",
           duration: "2024 - 2027",
@@ -160,6 +161,7 @@ const en = {
       },
     },
     work: {
+    featured: {"label":"Featured internship","title":"Combak · Full-stack AI development","text":"A dedicated page presents the context, missions, Ask Combak results and Tom Rouchy's recommendation letter.","stageButton":"Internship page","letterButton":"Letter"},
       title: "Professional Experiences",
       badges: { recent: "Most recent", past: "Past experience" },
       seeMore: "See more",
@@ -888,6 +890,7 @@ const en = {
         p2: "The most interesting challenge was crafting 30 questions with a genuinely progressive difficulty curve and executing each query safely against the live database.",
       },
     },
+    stageCombak: {"title":"Internship at Combak","badge":"BUT2 internship · Conversational AI","heading":"Full-stack developer on Sam, Combak's AI recommendation assistant.","intro":"For nine weeks, I helped make Ask Combak more reliable, production-ready and scalable: a conversational assistant able to query the real refurbished-product catalog and guide users toward relevant offers.","keyFigures":[{"label":"Period","value":"13 April - 17 June 2026"},{"label":"Role","value":"Full-stack developer"},{"label":"Main project","value":"Sam / Ask Combak"}],"summaryTitle":"Internship summary","summaryText":"Combak compares refurbished-product offers from partner merchants. My mission was to evolve Sam, an AI assistant already initiated by the company, into a reliable, measurable and extensible product-discovery feature.","problems":[{"title":"Information overload","text":"The catalog contains many models, merchants and offers, sometimes more than fifty offers for a single product."},{"title":"Need for guidance","text":"Users do not always know how to translate their needs into technical criteria: storage, condition, warranty, budget or battery life."},{"title":"Blog-to-purchase friction","text":"Part of the traffic comes through SEO content. The goal was to turn that intent into an actionable product recommendation."}],"missionsTitle":"Work completed","missions":["Redesigned the conversational interface, with special attention to mobile UX.","Implemented multi-model orchestration with streaming and function calling.","Built category-agnostic conversational memory.","Added guardrails to avoid hallucinated prices, models or non-existent offers.","Created a monitoring backoffice: KPIs, LLM cost, feedback and revenue attribution.","Contributed to new product categories and first-party tracking."],"resultsTitle":"Results","results":[{"title":"Ask Combak publicly launched","text":"Sam went live during the internship, on 21 May 2026, and was used by real visitors."},{"title":"Improved reliability","text":"Recommendations rely on Typesense and MongoDB, with real catalog data and typed Zod schemas."},{"title":"Product monitoring","text":"The backoffice tracks engagement, displayed and clicked offers, feedback and LLM cost by model."},{"title":"Extensible foundation","text":"The category-agnostic approach makes it easier to extend Sam to new product families without rewriting the chatbot."}],"recommendation":{"label":"Recommendation letter","title":"Combak recommendation","p1":"From his first days, Marin quickly integrated into our team and showed strong technical autonomy as well as a genuine willingness to learn.","p2":"His main role was to design end-to-end features on our platform, from the back end to the interface, while integrating artificial intelligence.","highlights":["Designing and launching Ask Combak, our AI-based conversational shopping assistant: hybrid architecture, tools connected to our catalog, anti-hallucination guardrails and a mobile-first interface.","Building the assistant's backoffice monitoring: usage, quality and cost tracking, conversation review and A/B testing.","Deploying six new product categories end to end (coffee machines, washing machines, TVs...) and integrating new merchant partners."],"p3":"Marin has real technical rigor, strong execution skills and autonomy. He adapted to a changing startup environment, quickly took ownership of a substantial codebase and showed great seriousness in his missions. His curiosity and attention to quality are real strengths.","quote":"Marin is very clearly a developer we would have liked to keep on the team.","author":"Tom Rouchy","role":"Co-founder & CEO, Combak","previewButton":"Preview letter","downloadButton":"Download letter"},"mentor":{"label":"Internship supervisor","name":"Tom Rouchy","text":"Co-founder and CEO of Combak, Tom Rouchy supervised my internship day to day: product framing, code reviews, technical trade-offs and guidance on language-model engineering.","websiteButton":"Combak website"},"report":{"title":"Full report","text":"The report details the context, architecture, approach, results and skills developed during the internship.","previewButton":"Preview","downloadButton":"Download"},"preview":{"openTab":"Open in new tab","close":"Close","reportTitle":"Internship report","letterTitle":"Recommendation letter"}},
 };
 
 export type Dict = typeof en;
@@ -924,6 +927,7 @@ const fr: Dict = {
       },
     },
     home: {
+    combakSpotlight: {"label":"Stage Combak","text":"Découvrez mon stage full-stack IA et la recommandation de mon maître de stage.","stageButton":"Voir le stage","reportButton":"Rapport","letterButton":"Lettre","reportPreviewTitle":"Rapport de stage","letterPreviewTitle":"Lettre de recommandation","openReport":"Ouvrir dans un onglet","openLetter":"Ouvrir dans un onglet"},
       eyebrow: "Portfolio {year} · Web & Mobile",
       greeting: "Bonjour,",
       iam: "je suis",
@@ -968,7 +972,7 @@ const fr: Dict = {
       badges: { current: "En cours", completed: "Terminé" },
       items: [
         {
-          title: "Échange universitaire Erasmus+ — Informatique",
+          title: "Échange universitaire Erasmus — Informatique",
           institution: "TU Dublin — Campus de Tallaght, Irlande",
           result: "Semestre 5 (cours en anglais)",
           duration: "Sept. 2026 - Janv. 2027",
@@ -976,7 +980,7 @@ const fr: Dict = {
             "Cours de DevOps (CI/CD), Virtualisation, AI Theory to Practice et Trustworthy AI, avec projets collaboratifs internationaux.",
         },
         {
-          title: "BUT Informatique (Spécialité IA)",
+          title: "BUT Informatique (Parcours Développement - Spécialité IA)",
           institution: "IUT de Vannes (Université Bretagne Sud)",
           result: "étudiant en 3e année",
           duration: "2024 - 2027",
@@ -1052,6 +1056,7 @@ const fr: Dict = {
       },
     },
     work: {
+    featured: {"label":"Stage mis en avant","title":"Combak · Développement full-stack IA","text":"Une page dédiée présente le contexte, les missions, les résultats sur Ask Combak et la lettre de recommandation de Tom Rouchy.","stageButton":"Page du stage","letterButton":"Lettre"},
       title: "Expériences professionnelles",
       badges: { recent: "La plus récente", past: "Expérience passée" },
       seeMore: "Voir plus",
@@ -1780,6 +1785,7 @@ const fr: Dict = {
         p2: "Le défi le plus intéressant a été de concevoir 30 questions avec une vraie courbe de difficulté progressive et d'exécuter chaque requête de façon fiable sur la base en direct.",
       },
     },
+    stageCombak: {"title":"Stage chez Combak","badge":"Stage BUT2 · IA conversationnelle","heading":"Développeur full-stack sur Sam, l'assistant IA de recommandation de Combak.","intro":"Pendant neuf semaines, j'ai contribué à fiabiliser, industrialiser et faire évoluer Ask Combak, un assistant conversationnel capable d'interroger le catalogue réel de produits reconditionnés pour guider les utilisateurs vers des offres pertinentes.","keyFigures":[{"label":"Période","value":"13 avril - 17 juin 2026"},{"label":"Rôle","value":"Développeur full-stack"},{"label":"Projet phare","value":"Sam / Ask Combak"}],"summaryTitle":"Résumé du stage","summaryText":"Combak compare des offres de produits reconditionnés issues de marchands partenaires. Ma mission consistait à faire évoluer Sam, un assistant IA déjà initié par l'entreprise, pour en faire une brique fiable, mesurable et extensible de découverte produit.","problems":[{"title":"Surcharge d'information","text":"Le catalogue regroupe de nombreux modèles, marchands et offres, avec parfois plus de cinquante propositions pour un même produit."},{"title":"Besoin d'accompagnement","text":"Les utilisateurs ne savent pas toujours traduire leur usage en critères techniques : stockage, état, garantie, budget ou autonomie."},{"title":"Friction blog vers achat","text":"Une partie du trafic arrive par le contenu SEO. L'enjeu était de transformer cette intention en recommandation produit exploitable."}],"missionsTitle":"Missions réalisées","missions":["Refonte de l'interface conversationnelle, avec un soin particulier porté au mobile.","Mise en place d'une orchestration multi-modèle avec streaming et function calling.","Développement d'une mémoire conversationnelle agnostique aux catégories produit.","Ajout de garde-fous pour éviter l'hallucination de prix, modèles ou offres inexistantes.","Création d'un backoffice de suivi : KPIs, coût LLM, feedback, attribution de revenu.","Contribution au déploiement de nouvelles catégories et au tracking first-party."],"resultsTitle":"Résultats obtenus","results":[{"title":"Ask Combak lancé publiquement","text":"Sam a été mis en production pendant le stage, le 21 mai 2026, et utilisé par de vrais visiteurs."},{"title":"Fiabilité renforcée","text":"Les recommandations s'appuient sur Typesense et MongoDB, avec des données catalogue réelles et des schémas Zod typés."},{"title":"Pilotage produit","text":"Le backoffice permet de suivre l'engagement, les offres vues et cliquées, le feedback et le coût LLM par modèle."},{"title":"Socle extensible","text":"L'approche category-agnostic facilite l'extension de Sam à de nouvelles familles de produits sans réécrire le chatbot."}],"recommendation":{"label":"Lettre de recommandation","title":"Recommandation de Combak","p1":"Dès son arrivée, Marin s'est rapidement intégré à notre équipe et a fait preuve d'une grande autonomie technique et d'une réelle volonté d'apprendre.","p2":"Son rôle principal a été de concevoir des fonctionnalités de bout en bout sur notre plateforme, du back-end jusqu'à l'interface, en y intégrant de l'intelligence artificielle.","highlights":["Concevoir et mettre en ligne Ask Combak, notre assistant d'achat conversationnel basé sur l'IA : architecture hybride, outils connectés à notre catalogue, garde-fous contre les hallucinations et interface pensée pour le mobile.","Construire le pilotage de cet assistant dans notre backoffice : suivi d'usage, de qualité et de coûts, relecture des conversations et test A/B.","Déployer de bout en bout six nouvelles catégories de produits (machines à café, lave-linge, téléviseurs...) et intégrer de nouveaux partenaires marchands."],"p3":"Marin possède une réelle rigueur technique, une grande capacité d'exécution et d'autonomie. Il a su s'adapter à l'environnement startup, souvent changeant, prendre en main une base de code conséquente en très peu de temps et faire preuve d'un grand sérieux dans ses missions. Sa curiosité et son souci de la qualité sont de vrais atouts.","quote":"Marin est très clairement un développeur que nous aurions aimé garder dans l'équipe.","author":"Tom Rouchy","role":"Cofondateur & CEO Combak","previewButton":"Prévisualiser la lettre","downloadButton":"Télécharger la lettre"},"mentor":{"label":"Maître de stage","name":"Tom Rouchy","text":"Cofondateur et CEO de Combak, Tom Rouchy a encadré mon stage au quotidien : cadrage produit, revues de code, arbitrages techniques et accompagnement sur l'ingénierie des modèles de langage.","websiteButton":"Site Combak"},"report":{"title":"Rapport complet","text":"Le rapport détaille le contexte, l'architecture, la démarche, les résultats et les compétences développées pendant le stage.","previewButton":"Prévisualiser","downloadButton":"Télécharger"},"preview":{"openTab":"Ouvrir dans un onglet","close":"Fermer","reportTitle":"Rapport de stage","letterTitle":"Lettre de recommandation"}},
 };
 
 const de: Dict = {
@@ -1814,6 +1820,7 @@ const de: Dict = {
       },
     },
     home: {
+    combakSpotlight: {"label":"Praktikum bei Combak","text":"Entdecken Sie mein Full-Stack-KI-Praktikum und die Empfehlung meines Betreuers.","stageButton":"Praktikum ansehen","reportButton":"Bericht","letterButton":"Empfehlung","reportPreviewTitle":"Praktikumsbericht","letterPreviewTitle":"Empfehlungsschreiben","openReport":"In neuem Tab öffnen","openLetter":"In neuem Tab öffnen"},
       eyebrow: "Portfolio {year} · Web & Mobile",
       greeting: "Hallo,",
       iam: "ich bin",
@@ -1858,7 +1865,7 @@ const de: Dict = {
       badges: { current: "Laufend", completed: "Abgeschlossen" },
       items: [
         {
-          title: "Erasmus+ Auslandssemester — Informatik",
+          title: "Erasmus Auslandssemester — Informatik",
           institution: "TU Dublin — Campus Tallaght, Irland",
           result: "5. Semester (auf Englisch)",
           duration: "Sept. 2026 - Jan. 2027",
@@ -1866,7 +1873,7 @@ const de: Dict = {
             "Kurse in DevOps (CI/CD), Virtualisierung, AI Theory to Practice und Trustworthy AI sowie internationale Teamprojekte.",
         },
         {
-          title: "BUT Informatik (Schwerpunkt KI)",
+          title: "BUT Informatik (Schwerpunkt Entwicklung - Spezialisierung KI)",
           institution: "IUT Vannes (Université Bretagne Sud)",
           result: "Student im 3. Studienjahr",
           duration: "2024 - 2027",
@@ -1942,6 +1949,7 @@ const de: Dict = {
       },
     },
     work: {
+    featured: {"label":"Hervorgehobenes Praktikum","title":"Combak · Full-Stack-KI-Entwicklung","text":"Eine eigene Seite stellt Kontext, Aufgaben, Ergebnisse rund um Ask Combak und das Empfehlungsschreiben von Tom Rouchy vor.","stageButton":"Praktikumsseite","letterButton":"Empfehlung"},
       title: "Berufserfahrung",
       badges: { recent: "Aktuellste", past: "Frühere Erfahrung" },
       seeMore: "Mehr anzeigen",
@@ -2670,6 +2678,7 @@ const de: Dict = {
         p2: "Die spannendste Herausforderung war, 30 Fragen mit einer wirklich progressiven Schwierigkeitskurve zu gestalten und jede Abfrage sicher auf der laufenden Datenbank auszuführen.",
       },
     },
+    stageCombak: {"title":"Praktikum bei Combak","badge":"BUT2-Praktikum · Dialogbasierte KI","heading":"Full-Stack-Entwickler für Sam, Combaks KI-Empfehlungsassistenten.","intro":"Neun Wochen lang habe ich dazu beigetragen, Ask Combak zuverlässiger, produktionsreifer und skalierbarer zu machen: ein dialogbasierter Assistent, der den realen Katalog refurbished Produkte abfragt und Nutzer zu passenden Angeboten führt.","keyFigures":[{"label":"Zeitraum","value":"13. April - 17. Juni 2026"},{"label":"Rolle","value":"Full-Stack-Entwickler"},{"label":"Hauptprojekt","value":"Sam / Ask Combak"}],"summaryTitle":"Zusammenfassung des Praktikums","summaryText":"Combak vergleicht Angebote refurbished Produkte von Partnerhändlern. Meine Aufgabe war es, Sam, einen bereits vom Unternehmen initiierten KI-Assistenten, zu einer zuverlässigen, messbaren und erweiterbaren Produktentdeckungsfunktion weiterzuentwickeln.","problems":[{"title":"Informationsüberlastung","text":"Der Katalog enthält viele Modelle, Händler und Angebote, manchmal mehr als fünfzig Angebote für ein einziges Produkt."},{"title":"Orientierungsbedarf","text":"Nutzer wissen nicht immer, wie sie ihre Bedürfnisse in technische Kriterien übersetzen sollen: Speicher, Zustand, Garantie, Budget oder Akkulaufzeit."},{"title":"Reibung zwischen Blog und Kauf","text":"Ein Teil des Traffics kommt über SEO-Inhalte. Ziel war es, diese Absicht in eine konkrete Produktempfehlung zu verwandeln."}],"missionsTitle":"Umgesetzte Aufgaben","missions":["Neugestaltung der dialogbasierten Oberfläche mit besonderem Fokus auf Mobile UX.","Umsetzung einer Multi-Modell-Orchestrierung mit Streaming und Function Calling.","Entwicklung eines kategorieunabhängigen Konversationsgedächtnisses.","Einbau von Schutzmechanismen gegen erfundene Preise, Modelle oder nicht existierende Angebote.","Aufbau eines Monitoring-Backoffice: KPIs, LLM-Kosten, Feedback und Umsatzattribution.","Mitarbeit an neuen Produktkategorien und am First-Party-Tracking."],"resultsTitle":"Ergebnisse","results":[{"title":"Ask Combak öffentlich gestartet","text":"Sam ging während des Praktikums am 21. Mai 2026 live und wurde von echten Besuchern genutzt."},{"title":"Zuverlässigkeit verbessert","text":"Die Empfehlungen basieren auf Typesense und MongoDB, mit realen Katalogdaten und typisierten Zod-Schemas."},{"title":"Produkt-Monitoring","text":"Das Backoffice verfolgt Engagement, angezeigte und geklickte Angebote, Feedback und LLM-Kosten pro Modell."},{"title":"Erweiterbare Grundlage","text":"Der kategorieunabhängige Ansatz erleichtert die Erweiterung von Sam auf neue Produktfamilien, ohne den Chatbot neu zu schreiben."}],"recommendation":{"label":"Empfehlungsschreiben","title":"Empfehlung von Combak","p1":"Schon zu Beginn integrierte sich Marin schnell in unser Team und zeigte große technische Selbstständigkeit sowie einen echten Lernwillen.","p2":"Seine Hauptaufgabe bestand darin, End-to-End-Funktionen auf unserer Plattform zu entwickeln, vom Backend bis zur Oberfläche, inklusive künstlicher Intelligenz.","highlights":["Konzeption und Veröffentlichung von Ask Combak, unserem KI-basierten dialogbasierten Einkaufsassistenten: hybride Architektur, mit unserem Katalog verbundene Tools, Schutzmechanismen gegen Halluzinationen und eine mobile-first Oberfläche.","Aufbau des Monitorings dieses Assistenten im Backoffice: Nutzung, Qualität und Kosten, Review von Gesprächen und A/B-Tests.","End-to-End-Bereitstellung von sechs neuen Produktkategorien (Kaffeemaschinen, Waschmaschinen, Fernseher...) und Integration neuer Händlerpartner."],"p3":"Marin besitzt echte technische Sorgfalt, eine große Ausführungsstärke und Selbstständigkeit. Er konnte sich an ein oft wechselndes Startup-Umfeld anpassen, sich sehr schnell in eine umfangreiche Codebasis einarbeiten und seine Aufgaben mit großer Ernsthaftigkeit erfüllen. Seine Neugier und sein Qualitätsanspruch sind echte Stärken.","quote":"Marin ist ganz klar ein Entwickler, den wir gerne im Team behalten hätten.","author":"Tom Rouchy","role":"Mitgründer & CEO Combak","previewButton":"Empfehlung ansehen","downloadButton":"Empfehlung herunterladen"},"mentor":{"label":"Praktikumsbetreuer","name":"Tom Rouchy","text":"Tom Rouchy, Mitgründer und CEO von Combak, betreute mein Praktikum im Alltag: Produktdefinition, Code-Reviews, technische Abwägungen und Begleitung im Bereich Language-Model-Engineering.","websiteButton":"Combak-Website"},"report":{"title":"Vollständiger Bericht","text":"Der Bericht beschreibt Kontext, Architektur, Vorgehen, Ergebnisse und die während des Praktikums entwickelten Kompetenzen.","previewButton":"Ansehen","downloadButton":"Herunterladen"},"preview":{"openTab":"In neuem Tab öffnen","close":"Schließen","reportTitle":"Praktikumsbericht","letterTitle":"Empfehlungsschreiben"}},
 };
 
 export const translations: Record<Lang, Dict> = { en, fr, de };

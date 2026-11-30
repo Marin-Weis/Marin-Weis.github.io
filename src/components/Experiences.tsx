@@ -9,12 +9,22 @@ import imgPython from "../assets/techno/pyhton.png";
 import imgKotlin from "../assets/techno/Kotlin.jpg";
 import imgSQL from "../assets/techno/SQL.png";
 import imgC from "../assets/techno/C.png";
-import imgPhp from "../assets/techno/Php.png";
 import imgReact from "../assets/techno/react.svg";
 import imgTS from "../assets/techno/typescript.svg";
-import imgVue from "../assets/techno/vuedotjs.svg";
 import imgNode from "../assets/techno/nodedotjs.svg";
 import imgMongo from "../assets/techno/mongodb.svg";
+import imgSpringBoot from "../assets/techno/spring-boot.svg";
+import imgPostgreSQL from "../assets/techno/postgresql.svg";
+import imgNextjs from "../assets/techno/nextdotjs.svg";
+import imgFastAPI from "../assets/techno/fastapi.svg";
+import imgDocker from "../assets/techno/docker.svg";
+import imgAnsible from "../assets/techno/ansible.svg";
+import imgPrometheus from "../assets/techno/prometheus.svg";
+import imgGrafana from "../assets/techno/grafana.svg";
+import imgGit from "../assets/techno/git.svg";
+import imgGitHubActions from "../assets/techno/github-actions.svg";
+import imgLinux from "../assets/techno/linux.svg";
+import imgAndroid from "../assets/techno/android.svg";
 
 import lycee from "../assets/education/lycee2.webp";
 import iut from "../assets/education/iut.png";
@@ -27,13 +37,23 @@ const skills = [
   { name: "Python", img: imgPython },
   { name: "C", img: imgC },
   { name: "SQL", img: imgSQL },
-  { name: "PHP", img: imgPhp },
   { name: "JavaScript", img: imgJS },
   { name: "TypeScript", img: imgTS },
   { name: "React", img: imgReact },
-  { name: "Vue.js", img: imgVue },
   { name: "Node.js", img: imgNode },
   { name: "MongoDB", img: imgMongo },
+  { name: "Spring Boot", img: imgSpringBoot },
+  { name: "PostgreSQL", img: imgPostgreSQL },
+  { name: "Next.js", img: imgNextjs },
+  { name: "FastAPI", img: imgFastAPI },
+  { name: "Docker", img: imgDocker },
+  { name: "Ansible", img: imgAnsible },
+  { name: "Prometheus", img: imgPrometheus },
+  { name: "Grafana", img: imgGrafana },
+  { name: "Git", img: imgGit },
+  { name: "GitHub Actions", img: imgGitHubActions },
+  { name: "Linux", img: imgLinux },
+  { name: "Android", img: imgAndroid },
   { name: "HTML", img: imgHTML },
   { name: "CSS", img: imgCSS },
 ];

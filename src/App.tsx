@@ -10,6 +10,7 @@ import Projects from "./components/Projects";
 import FirstAidCaseStudy from "./components/FirstAidCaseStudy";
 import DualCaseStudy from "./components/DualCaseStudy";
 import AskCombakCaseStudy from "./components/AskCombakCaseStudy";
+import StageCombakCaseStudy from "./components/StageCombakCaseStudy";
 import MongolingoCaseStudy from "./components/MongolingoCaseStudy";
 import DevopsLabCaseStudy from "./components/DevopsLabCaseStudy";
 import IncidentTrackerCaseStudy from "./components/IncidentTrackerCaseStudy";
@@ -58,6 +59,11 @@ const ROUTE_SEO: Record<string, { title: string; description: string }> = {
     title: "Ask Combak — Assistant Shopping IA Conversationnel (Stage Full-Stack) | Marin Weis",
     description:
       "Étude de cas Ask Combak : conception d'un assistant conversationnel IA (Next.js, React, TypeScript, Claude) lors du stage de Marin Weis chez Combak.",
+  },
+  "/stage-combak": {
+    title: "Stage Full-Stack IA chez Combak — Recommandation & Rapport | Marin Weis",
+    description:
+      "Stage de Marin Weis chez Combak (avril – juin 2026) : développement full-stack de l'assistant IA Ask Combak, résultats, lettre de recommandation et rapport de stage.",
   },
   "/mongolingo": {
     title: "Mongolingo — Apprendre MongoDB & NoSQL en Temps Réel | Marin Weis",
@@ -201,6 +207,14 @@ const RoutedContent = () => {
             element={
               <CaseStudyPage>
                 <AskCombakCaseStudy />
+              </CaseStudyPage>
+            }
+          />
+          <Route
+            path="/stage-combak"
+            element={
+              <CaseStudyPage>
+                <StageCombakCaseStudy />
               </CaseStudyPage>
             }
           />

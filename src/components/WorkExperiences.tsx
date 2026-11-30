@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Briefcase,
   LifeBuoy,
@@ -7,6 +8,7 @@ import {
   Code2,
   ChevronDown,
   Globe,
+  FileText,
 } from "lucide-react";
 import Title from "./Title";
 import { useLanguage } from "../i18n/language";
@@ -54,6 +56,34 @@ const WorkExperiences = () => {
 
       <div className="grid md:grid-cols-[1.2fr,0.8fr] gap-8">
         <div className="space-y-4">
+          <div className="glass-card relative overflow-hidden px-5 py-4 md:px-6 md:py-5 space-y-2">
+            <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-accent to-primary/70" />
+            <span className="badge badge-accent badge-sm">
+              {t.work.featured.label}
+            </span>
+            <h3 className="font-semibold text-base md:text-lg">
+              {t.work.featured.title}
+            </h3>
+            <p className="text-xs md:text-sm text-base-content/80">
+              {t.work.featured.text}
+            </p>
+            <div className="flex flex-wrap gap-2 pt-1">
+              <Link to="/stage-combak" className="btn btn-accent btn-sm gap-1">
+                <Briefcase className="w-4 h-4" />
+                {t.work.featured.stageButton}
+              </Link>
+              <a
+                href={`${import.meta.env.BASE_URL}stage-combak/lettre-recommandation-combak-marin-weis.pdf`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline btn-sm gap-1"
+              >
+                <FileText className="w-4 h-4" />
+                {t.work.featured.letterButton}
+              </a>
+            </div>
+          </div>
+
           {visible.map((exp, index) => (
             <article
               key={exp.company + exp.period}

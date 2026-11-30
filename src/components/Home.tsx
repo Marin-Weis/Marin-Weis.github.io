@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { Send, ArrowRight, Eye, X, ExternalLink } from "lucide-react";
+import { Send, FolderOpen, Briefcase, FileText, Eye, X, ExternalLink } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import img from "../assets/profil/pp.jpg";
 import github from "../assets/icons/github.png";
@@ -74,7 +74,7 @@ const Home = () => {
             className="btn btn-outline md:btn-md btn-sm gap-2 hover:border-primary hover:bg-primary hover:text-primary-content"
           >
             <span>{t.home.projectsBtn}</span>
-            <ArrowRight className="w-4 h-4 md:w-5 md:h-5" />
+            <FolderOpen className="w-4 h-4 md:w-5 md:h-5" />
           </button>
 
           <button
@@ -120,6 +120,42 @@ const Home = () => {
             {t.home.currentlyText}{" "}
             <span className="font-semibold">{t.home.internships}</span>
           </span>
+        </div>
+
+        <div className="glass-card-soft relative overflow-hidden px-4 py-3 text-xs md:text-sm space-y-2 max-w-xl">
+          <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-accent to-primary/70" />
+          <span className="badge badge-accent badge-sm">
+            {t.home.combakSpotlight.label}
+          </span>
+          <p className="text-base-content/80">{t.home.combakSpotlight.text}</p>
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => navigate("/stage-combak")}
+              className="btn btn-accent btn-xs md:btn-sm gap-1"
+            >
+              <Briefcase className="w-3 h-3 md:w-4 md:h-4" />
+              {t.home.combakSpotlight.stageButton}
+            </button>
+            <a
+              href={`${import.meta.env.BASE_URL}stage-combak/lettre-recommandation-combak-marin-weis.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-xs md:btn-sm gap-1"
+            >
+              <FileText className="w-3 h-3 md:w-4 md:h-4" />
+              {t.home.combakSpotlight.letterButton}
+            </a>
+            <a
+              href={`${import.meta.env.BASE_URL}stage-combak/rapport-stage-combak-marin-weis.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline btn-xs md:btn-sm gap-1"
+            >
+              <FileText className="w-3 h-3 md:w-4 md:h-4" />
+              {t.home.combakSpotlight.reportButton}
+            </a>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-3 pt-1">
