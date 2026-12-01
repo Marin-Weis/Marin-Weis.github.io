@@ -99,9 +99,18 @@ const SeoHeadManager = () => {
     const ogDescEl = document.querySelector('meta[property="og:description"]');
     if (ogDescEl) ogDescEl.setAttribute("content", meta.description);
 
-    const canonicalUrl = `https://marin-weis.github.io${cleanPath === "/" ? "/" : cleanPath}`;
+    const canonicalUrl = `https://marin-weis.github.io${cleanPath === "/" ? "/" : `${cleanPath}/`}`;
     const canonicalEl = document.querySelector('link[rel="canonical"]');
     if (canonicalEl) canonicalEl.setAttribute("href", canonicalUrl);
+
+    const ogUrlEl = document.querySelector('meta[property="og:url"]');
+    if (ogUrlEl) ogUrlEl.setAttribute("content", canonicalUrl);
+
+    const twTitleEl = document.querySelector('meta[name="twitter:title"]');
+    if (twTitleEl) twTitleEl.setAttribute("content", meta.title);
+
+    const twDescEl = document.querySelector('meta[name="twitter:description"]');
+    if (twDescEl) twDescEl.setAttribute("content", meta.description);
   }, [location.pathname]);
 
   return null;

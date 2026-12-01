@@ -17,18 +17,19 @@
 - **Langues** : Français (Natif), Anglais (Professionnel/Technique), Allemand.
 
 ## Études de Cas & Projets Phares
-- [SplashTempo — Coach Natation & Sauvetage Android (Kotlin / Compose)](https://marin-weis.github.io/splash-tempo) : Application Android native (Kotlin, Jetpack Compose, Room, Coroutines) de fractionné natation/sauvetage avec calculateur CSS et historique hors-ligne.
-- [IoT Anomaly Pipeline — Python, Scikit-learn, DuckDB & FastAPI](https://marin-weis.github.io/iot-anomaly-pipeline) : Pipeline Data & ML de détection d'anomalies sur séries temporelles IoT (Pydantic v2, Pandas, Isolation Forest, SQL DuckDB, FastAPI, Matplotlib).
-- [Incident Tracker API — Java / Spring Boot 3, JWT & PostgreSQL](https://marin-weis.github.io/incident-tracker) : API REST backend Java / Spring Boot 3 de gestion d'incidents avec authentification JWT stateless, RBAC, filtrage dynamique JPA, migrations Flyway, erreurs RFC 7807, Swagger UI et Docker.
-- [DevOps Monitoring Lab — Ansible, Prometheus & Grafana as Code](https://marin-weis.github.io/devops-lab) : Projet personnel DevOps : service Python conteneurisé déployé avec un playbook Ansible idempotent et supervisé par Prometheus et Grafana (règles d'alerte et dashboard as code), pipeline GitHub Actions.
-- [Ask Combak — Assistant Shopping IA Conversationnel](https://marin-weis.github.io/ask-combak) : Assistant IA intégré au comparateur de produits reconditionnés Combak (Next.js, React, TypeScript, Claude AI, Analytics).
-- [Mongolingo — Plateforme Interactive d'Apprentissage MongoDB & NoSQL](https://marin-weis.github.io/mongolingo) : Application web style Duolingo avec 30 défis progressifs exécutés en temps réel sur MongoDB, explorateur de collections et import/export JSON/BSON.
-- [Dual Application — Application Android d'Évaluation Biathlon EPS](https://marin-weis.github.io/dual) : Application mobile Android (Kotlin) hors-ligne développée avec l'IUT de Vannes et le Collège Notre-Dame-La-Blanche pour gérer les performances élèves en temps réel.
-- [First Aid Application — Gestion & Affectation de Secouristes](https://marin-weis.github.io/first-aid) : Application Java / JavaFX de gestion des secouristes, de leurs certifications (PSE1, PSE2, SSA) et d'affectation algorithmique aux missions.
+- [Stage Full-Stack IA chez Combak — Recommandation & Rapport](https://marin-weis.github.io/stage-combak/) : Fiche complète du stage chez Combak (avril – juin 2026) incluant la lettre de recommandation de Tom Rouchy (CEO) et le rapport de stage.
+- [SplashTempo — Coach Natation & Sauvetage Android (Kotlin / Compose)](https://marin-weis.github.io/splash-tempo/) : Application Android native (Kotlin, Jetpack Compose, Room, Coroutines) de fractionné natation/sauvetage avec calculateur CSS et historique hors-ligne.
+- [IoT Anomaly Pipeline — Python, Scikit-learn, DuckDB & FastAPI](https://marin-weis.github.io/iot-anomaly-pipeline/) : Pipeline Data & ML de détection d'anomalies sur séries temporelles IoT (Pydantic v2, Pandas, Isolation Forest, SQL DuckDB, FastAPI, Matplotlib).
+- [Incident Tracker API — Java / Spring Boot 3, JWT & PostgreSQL](https://marin-weis.github.io/incident-tracker/) : API REST backend Java / Spring Boot 3 de gestion d'incidents avec authentification JWT stateless, RBAC, filtrage dynamique JPA, migrations Flyway, erreurs RFC 7807, Swagger UI et Docker.
+- [DevOps Monitoring Lab — Ansible, Prometheus & Grafana as Code](https://marin-weis.github.io/devops-lab/) : Projet personnel DevOps : service Python conteneurisé déployé avec un playbook Ansible idempotent et supervisé par Prometheus et Grafana (règles d'alerte et dashboard as code), pipeline GitHub Actions.
+- [Ask Combak — Assistant Shopping IA Conversationnel](https://marin-weis.github.io/ask-combak/) : Assistant IA intégré au comparateur de produits reconditionnés Combak (Next.js, React, TypeScript, Claude AI, Analytics).
+- [Mongolingo — Plateforme Interactive d'Apprentissage MongoDB & NoSQL](https://marin-weis.github.io/mongolingo/) : Application web style Duolingo avec 30 défis progressifs exécutés en temps réel sur MongoDB, explorateur de collections et import/export JSON/BSON.
+- [Dual Application — Application Android d'Évaluation Biathlon EPS](https://marin-weis.github.io/dual/) : Application mobile Android (Kotlin) hors-ligne développée avec l'IUT de Vannes et le Collège Notre-Dame-La-Blanche pour gérer les performances élèves en temps réel.
+- [First Aid Application — Gestion & Affectation de Secouristes](https://marin-weis.github.io/first-aid/) : Application Java / JavaFX de gestion des secouristes, de leurs certifications (PSE1, PSE2, SSA) et d'affectation algorithmique aux missions.
 
 ## Liens Officiels & Contact
 - Site Web : https://marin-weis.github.io/
-- CV PDF : https://marin-weis.github.io/CV_Weis_Marin.pdf
+- CV PDF (FR / EN / DE) : https://marin-weis.github.io/CV_Weis_Marin_FR.pdf · https://marin-weis.github.io/CV_Weis_Marin_EN.pdf · https://marin-weis.github.io/CV_Weis_Marin_DE.pdf
 - Dossier IA Complet : https://marin-weis.github.io/llms-full.txt
 - GitHub : https://github.com/Marin-Weis
 - LinkedIn : https://www.linkedin.com/in/marin-weis/
